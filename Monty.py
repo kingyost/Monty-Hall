@@ -13,7 +13,7 @@ def monty_hall_simulation(strategy="switch", num_runs=10000):
     """
     wins = 0
     
-    for _ in range(num_runs):
+    for i in range(num_runs):
         doors = [0, 0, 0]
         prize_door = random.randint(0, 2)
         doors[prize_door] = 1
